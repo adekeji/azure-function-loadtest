@@ -1,0 +1,17 @@
+version: v0.1
+testId: senigal-scale-to-50
+displayName: Senigal - scale function app to 50 instances
+testPlan: jmeter-script.jmx
+description: Latency-based load to drive scale-out to >=50 instances.
+engineInstances: 3
+env:
+  - name: HOST
+    value: senigal-f7fmeuhybycqgqam.westus3-01.azurewebsites.net
+  - name: VIRTUAL_USERS
+    value: "250"
+  - name: DURATION
+    value: "1500"
+  - name: RAMP_TIME
+    value: "120"
+failureCriteria: []
+autoStop: disable

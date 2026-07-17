@@ -1,0 +1,4 @@
+@baseUrl = https://senigal-f7fmeuhybycqgqam.westus3-01.azurewebsites.net/api/loadtest?cpuMs=1000&payloadKb=1
+
+GET {{baseUrl}}/
+Content-Type: application/json

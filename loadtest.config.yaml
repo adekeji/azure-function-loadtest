@@ -1,0 +1,42 @@
+version: v0.1
+displayName: Test - 07/02/2026 09:26:23 AM
+description: JMeter load test
+testPlan: jmeter-script.jmx
+testType: JMX
+engineInstances: 1
+env: []
+resourceId: >-
+  /subscriptions/a0286920-389d-4e31-9b71-15f9624ffbf2/resourceGroups/senigal/providers/Microsoft.LoadTestService/loadtests/instancepscallin
+referenceIdentities:
+  - type: SystemAssigned
+    kind: Metrics
+appComponents:
+  - resourceId: >-
+      /subscriptions/a0286920-389d-4e31-9b71-15f9624ffbf2/resourceGroups/senigal/providers/Microsoft.Storage/storageAccounts/senigala363
+    resourceName: senigala363
+    resourceType: Microsoft.Storage/storageAccounts
+    resourceGroup: senigal
+    subscriptionId: a0286920-389d-4e31-9b71-15f9624ffbf2
+    kind: StorageV2
+  - resourceId: >-
+      /subscriptions/a0286920-389d-4e31-9b71-15f9624ffbf2/resourceGroups/senigal/providers/microsoft.insights/components/senigal
+    resourceName: senigal
+    resourceType: microsoft.insights/components
+    resourceGroup: senigal
+    subscriptionId: a0286920-389d-4e31-9b71-15f9624ffbf2
+    kind: web
+  - resourceId: >-
+      /subscriptions/a0286920-389d-4e31-9b71-15f9624ffbf2/resourceGroups/senigal/providers/Microsoft.Web/serverFarms/ASP-senigal-a8f3
+    resourceName: ASP-senigal-a8f3
+    resourceType: Microsoft.Web/serverFarms
+    resourceGroup: senigal
+    subscriptionId: a0286920-389d-4e31-9b71-15f9624ffbf2
+    kind: elastic
+  - resourceId: >-
+      /subscriptions/a0286920-389d-4e31-9b71-15f9624ffbf2/resourceGroups/senigal/providers/Microsoft.Web/sites/senigal
+    resourceName: senigal
+    resourceType: Microsoft.Web/sites
+    resourceGroup: senigal
+    subscriptionId: a0286920-389d-4e31-9b71-15f9624ffbf2
+    kind: functionapp
+testId: 4e5425e8-dc9c-4cc2-9382-2dd2c0438696
